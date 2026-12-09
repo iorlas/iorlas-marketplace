@@ -115,7 +115,7 @@
         "url": "https://github.com/iorlas/iorlas-wip.git"
       },
       "description": "Private work-in-progress skills (needs git access to the private repo). channel-research, live-record, video-fetch, video-absorb, browser-lanes, ontology-designer, skill-designer, homelab.",
-      "version": "0.16.0",
+      "version": "0.16.1",
       "strict": true
     }
   ]
