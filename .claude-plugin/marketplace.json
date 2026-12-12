@@ -45,7 +45,7 @@
         "url": "https://github.com/iorlas/iorlas-delegate.git"
       },
       "description": "Detached worker sessions on any harness (codex, deepseek, grok, claude) through an MCP server: run, sessions, stop, resume by role. One stable live page shows every session and its owner in real time.",
-      "version": "0.73.0",
+      "version": "0.74.0",
       "strict": true
     },
     {
