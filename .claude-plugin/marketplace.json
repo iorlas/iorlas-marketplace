@@ -117,6 +117,16 @@
       "description": "Private work-in-progress skills (needs git access to the private repo). channel-research, live-record, video-fetch, video-absorb, browser-lanes, ontology-designer, reassess, skill-designer, homelab, delegate-watchdog.",
       "version": "0.24.2",
       "strict": true
+    },
+    {
+      "name": "ogy",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/yoselabs/ogy.git"
+      },
+      "description": "Requirements as a checked ontology kept in Git: capture, find, answer and review with few owner questions. Plus a panel skill and six expert-role skills.",
+      "version": "0.2.0",
+      "strict": true
     }
   ]
 }
