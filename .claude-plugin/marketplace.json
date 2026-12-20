@@ -49,16 +49,6 @@
       "strict": true
     },
     {
-      "name": "iorlas-task-loop",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/iorlas/iorlas-task-loop.git"
-      },
-      "description": "Autonomous task loop over a bd (beads) backlog: parallel sessions in worktrees or slots claim, plan, delegate, verify, land and close beads, with a live dashboard of every task, session and worker.",
-      "version": "0.23.408",
-      "strict": true
-    },
-    {
       "name": "iorlas-arch-review",
       "source": {
         "source": "url",
